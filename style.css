@@ -1,0 +1,23 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.table-flex {
+  display: flex;
+  gap: 2px;
+  margin-bottom: 20px;
+}
+
+.table-id {
+  width: 20px;
+}
+
+.table-title {
+  width: 200px;
+}
+
+.table-body {
+  width: 600px;
+}
